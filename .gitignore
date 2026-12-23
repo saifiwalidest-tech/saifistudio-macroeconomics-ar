@@ -1,0 +1,5 @@
+audio/_build/
+_dub_work/
+__pycache__/
+*.pyc
+.DS_Store

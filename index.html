@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الاقتصاد الكلي لطلبة الجامعة والسياسة والقانون | saifistudio</title>
+  <meta name="description" content="منصة تعليمية تفاعلية عربية في الاقتصاد الكلي موجهة لطلبة الجامعة والعلوم السياسية والقانون، تتضمن ملخصاً صوتياً مدبلجاً ومحاكيات عملية واختبارات تفاعلية. © 2026 saifistudio">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="saifistudio الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">س</span>
+        <span class="brand-text">
+          <strong>saifistudio</strong>
+          <small>أكاديمية الاقتصاد الكلي</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#audio-studio">الملخص الصوتي</a>
+        <a href="#modules">المحاور العلمية</a>
+        <a href="#simulator">المحاكي الكلي</a>
+        <a href="#quiz">اختبار المعارف</a>
+        <a href="#studio-ref">مرجع الأدوات</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">إصدار تعليمي عربي • © 2026 saifistudio</p>
+          <h1>الاقتصاد الكلي لطلبة الجامعة والسياسة والقانون</h1>
+          <p class="lead">
+            دليل أكاديمي مبسّط وتفاعلي يربط المؤشرات الاقتصادية الكبرى — كالناتج المحلي الإجمالي، التضخم،
+            الموازنة العامة، والسياسة النقدية — بآليات صنع القرار السياسي والنصوص القانونية والدستورية.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#audio-studio">استمع إلى الملخص الصوتي</a>
+            <a class="btn btn-secondary" href="#modules">تصفّح المحاور السبعة</a>
+            <a class="btn btn-ghost" href="#simulator">جرّب المحاكي الكلي</a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>7</dt><dd>محاور أكاديمية</dd></div>
+            <div><dt>3</dt><dd>محاكيات تفاعلية</dd></div>
+            <div><dt>6</dt><dd>أسئلة تقييمية</dd></div>
+            <div><dt>MP3</dt><dd>دبلجة عربية أصلية</dd></div>
+          </dl>
+        </div>
+
+        <aside class="hero-card" aria-label="بطاقة الإصدار">
+          <h2>لماذا هذا المساق؟</h2>
+          <ul class="check-list">
+            <li>لفهم كيف تُصاغ قوانين المالية والموازنات العامة داخل البرلمان.</li>
+            <li>لربط استقلالية البنك المركزي ومكافحة التضخم باستقرار الدولة.</li>
+            <li>لتحليل أثر السياسة التجارية والاتفاقيات الدولية على السيادة الاقتصادية.</li>
+            <li>لبناء قراءة نقدية للأزمات المالية والديون العمومية من منظور قانوني.</li>
+          </ul>
+          <div class="source-note">
+            <strong>مرجع الفيديو الأصلي:</strong>
+            <a href="https://youtu.be/H0ouKPhf86Y" target="_blank" rel="noopener noreferrer">
+              Comprendre l’économie facilement en 30 minutes
+            </a>
+            — قناة EGtube “Economie &amp; Gestion”. جميع حقوق الفيديو الأصلي محفوظة لصاحبه.
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="audio-studio" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">استوديو الدبلجة الصوتية • saifistudio</p>
+          <h2>الملخص الصوتي العربي المتزامن</h2>
+          <p>
+            إصدار صوتي عربي أصلي بلمسة استوديو ومؤثرات انتقال صوتية متوافقة، مع نص متزامن وتنقل مباشر بين الفصول.
+            أُنتج بتقنية <code>edge-tts</code> و<code>FFmpeg</code>، مع إرفاق خط دبلجة محلي (<code>dubbing_pipeline.py</code>) لمن يملك حق دبلجة فيديو محلياً.
+          </p>
+        </div>
+
+        <div class="audio-grid">
+          <div class="player-card">
+            <div class="player-top">
+              <div>
+                <span class="badge">صوت عربي واضح</span>
+                <h3 id="now-playing-title">مقدمة: لماذا يحتاج طالب السياسة والقانون إلى الاقتصاد الكلي؟</h3>
+              </div>
+              <span class="duration-pill" id="audio-duration">--:--</span>
+            </div>
+
+            <audio id="macro-audio" controls preload="metadata" aria-label="مشغل الملخص الصوتي في الاقتصاد الكلي">
+              <source src="assets/macro_dub_ar.mp3" type="audio/mpeg">
+              <track kind="subtitles" src="assets/macro_dub_ar.vtt" srclang="ar" label="الترجمة العربية" default>
+              متصفحك لا يدعم تشغيل الصوت.
+            </audio>
+
+            <div class="subtitle-box" aria-live="polite">
+              <small>النص المتزامن:</small>
+              <p id="live-subtitle">اضغط تشغيل للاستماع إلى الملخص الصوتي الكامل أو اختر فصلاً من القائمة الجانبية.</p>
+            </div>
+
+            <div class="player-actions">
+              <a class="btn btn-secondary btn-sm" href="assets/macro_dub_ar.mp3" download>تحميل الصوت (MP3)</a>
+              <a class="btn btn-ghost btn-sm" href="assets/macro_dub_ar.vtt" download>تحميل النص المتزامن (VTT)</a>
+              <a class="btn btn-ghost btn-sm" href="https://youtu.be/H0ouKPhf86Y" target="_blank" rel="noopener noreferrer">مشاهدة الفيديو المرجعي على YouTube</a>
+            </div>
+          </div>
+
+          <div class="chapters-card">
+            <h3>فصول الملخص الصوتي</h3>
+            <ol id="chapters-list" class="chapters-list">
+              <li class="chapter-skeleton">جارٍ تحميل الفصول...</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="modules" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">المحتوى الأكاديمي</p>
+          <h2>المحاور السبعة: اقتصاد • سياسة • قانون</h2>
+          <p>اختر محوراً لقراءة المفهوم الاقتصادي الكلي، وزاويته السياسية، وانعكاسه القانوني والدستوري.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="تصفية الزوايا التحليلية">
+          <button class="filter-btn active" type="button" data-lens="all">جميع الزوايا</button>
+          <button class="filter-btn" type="button" data-lens="econ">الزاوية الاقتصادية</button>
+          <button class="filter-btn" type="button" data-lens="pol">الزاوية السياسية</button>
+          <button class="filter-btn" type="button" data-lens="law">الزاوية القانونية</button>
+        </div>
+
+        <div id="modules-grid" class="modules-grid"></div>
+      </div>
+    </section>
+
+    <section id="simulator" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">التطبيق العملي</p>
+          <h2>المحاكي التفاعلي للاقتصاد الكلي</h2>
+          <p>عدّل القيم أدناه لتفهم أثر الاستهلاك والاستثمار والإنفاق العام والتضخم والدين العمومي على توازن الدولة.</p>
+        </div>
+
+        <div class="sim-grid">
+          <article class="sim-card">
+            <h3>حاسبة الناتج المحلي الإجمالي (GDP)</h3>
+            <p class="formula">Y = C + I + G + (X − M)</p>
+            <div class="slider-group">
+              <label for="sim-c">الاستهلاك الخاص (C): <strong id="val-c">120</strong> مليار</label>
+              <input id="sim-c" type="range" min="40" max="250" value="120">
+            </div>
+            <div class="slider-group">
+              <label for="sim-i">الاستثمار (I): <strong id="val-i">50</strong> مليار</label>
+              <input id="sim-i" type="range" min="10" max="140" value="50">
+            </div>
+            <div class="slider-group">
+              <label for="sim-g">الإنفاق الحكومي (G): <strong id="val-g">60</strong> مليار</label>
+              <input id="sim-g" type="range" min="15" max="150" value="60">
+            </div>
+            <div class="slider-group">
+              <label for="sim-x">الصادرات (X): <strong id="val-x">45</strong> مليار</label>
+              <input id="sim-x" type="range" min="5" max="150" value="45">
+            </div>
+            <div class="slider-group">
+              <label for="sim-m">الواردات (M): <strong id="val-m">40</strong> مليار</label>
+              <input id="sim-m" type="range" min="5" max="150" value="40">
+            </div>
+            <div class="sim-result">
+              <div><span>الناتج المحلي الإجمالي (Y)</span><strong id="out-gdp">235 مليار</strong></div>
+              <div><span>الميزان التجاري (X − M)</span><strong id="out-nx">+5 مليار</strong></div>
+            </div>
+            <p class="sim-note" id="note-gdp"></p>
+          </article>
+
+          <article class="sim-card">
+            <h3>حاسبة التضخم والموازنة العامة</h3>
+            <div class="input-row">
+              <div class="field">
+                <label for="sim-nom">الناتج الاسمي (مليار)</label>
+                <input id="sim-nom" type="number" value="250" min="10" step="5">
+              </div>
+              <div class="field">
+                <label for="sim-inf">معدل التضخم (%)</label>
+                <input id="sim-inf" type="number" value="6.5" min="-5" max="80" step="0.5">
+              </div>
+            </div>
+            <div class="input-row">
+              <div class="field">
+                <label for="sim-rev">إيرادات الدولة (مليار)</label>
+                <input id="sim-rev" type="number" value="52" min="0" step="2">
+              </div>
+              <div class="field">
+                <label for="sim-exp">نفقات الدولة (مليار)</label>
+                <input id="sim-exp" type="number" value="64" min="0" step="2">
+              </div>
+            </div>
+            <div class="sim-result">
+              <div><span>الناتج الحقيقي التقديري</span><strong id="out-real">234.7 مليار</strong></div>
+              <div><span>رصيد الموازنة</span><strong id="out-fiscal">-12.0 مليار</strong></div>
+              <div><span>نسبة العجز/الفائض إلى الناتج</span><strong id="out-fiscal-pct">-4.8%</strong></div>
+            </div>
+            <p class="sim-note" id="note-fiscal"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quiz" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">التقييم الذاتي</p>
+          <h2>اختبار الاقتصاد الكلي والسياسة والقانون</h2>
+          <p>أجب عن الأسئلة الستة لتحصل على نتيجتك الفورية مع التفسير الأكاديمي لكل إجابة.</p>
+        </div>
+        <div id="quiz-container" class="quiz-grid"></div>
+        <div class="quiz-summary" id="quiz-summary" aria-live="polite">
+          <span>النتيجة الحالية: <strong id="quiz-score">0 / 6</strong></span>
+          <button type="button" class="btn btn-secondary btn-sm" id="quiz-reset">إعادة الاختبار</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="studio-ref" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">مرجع استوديو الفيديو والموشن</p>
+          <h2>الأدوات المرشّحة لدبلجة وتطوير الفيديوهات التعليمية</h2>
+          <p>من أصل قائمة الـ 18 مستودعاً المعتمدة في استوديو Muse، إليك أنسب 3 أدوات لتوسيع هذا المشروع إلى فيديوهات موشن كاملة:</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>الأداة</th>
+                <th>الدور في الإنتاج</th>
+                <th>الحالة</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="https://github.com/FFmpeg/FFmpeg" target="_blank" rel="noopener noreferrer">FFmpeg</a></td>
+                <td>مزج الصوت العربي مع المؤثرات، ضبط مستوى الصوت، والتصدير النهائي.</td>
+                <td><span class="status-ok">مثبّت ومستخدم الآن</span></td>
+              </tr>
+              <tr>
+                <td><a href="https://github.com/remotion-dev/remotion" target="_blank" rel="noopener noreferrer">Remotion</a></td>
+                <td>إنتاج فيديوهات رسوم بيانية وموشن جرافيك لاقتصاد الكلي برمجياً (React).</td>
+                <td><span class="status-ask">يتطلب موافقة قبل التثبيت</span></td>
+              </tr>
+              <tr>
+                <td><a href="https://github.com/browser-use/video-use" target="_blank" rel="noopener noreferrer">video-use</a></td>
+                <td>أتمتة القص والمونتاج وتجهيز لقطات الفيديو التعليمية بالذكاء الاصطناعي.</td>
+                <td><span class="status-ask">يتطلب موافقة قبل التثبيت</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>saifistudio — أكاديمية الاقتصاد الكلي</strong>
+        <p>© 2026 saifistudio (saifiwalidest@gmail.com). جميع حقوق التصميم والتجميع والدبلجة العربية محفوظة.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://youtu.be/H0ouKPhf86Y" target="_blank" rel="noopener noreferrer">الفيديو المرجعي (EGtube)</a>
+        <a href="LICENSE">الترخيص وحقوق الملكية</a>
+        <a href="README.md">توثيق المشروع</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
